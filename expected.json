@@ -1,0 +1,14 @@
+[
+  {
+    "decision": "allow",
+    "next": "deliver a task message"
+  },
+  {
+    "decision": "block",
+    "next": "return the prior receipt"
+  },
+  {
+    "decision": "block",
+    "next": "return the prior receipt"
+  }
+]

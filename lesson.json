@@ -1,0 +1,17 @@
+{
+  "id": "agent-messaging-01-duplicate",
+  "title": "Deliver a task message with a duplicate check",
+  "objective": "Before you deliver a task message, apply this check. Check the request ID against the durable receipt index. On failure, return the prior receipt.",
+  "scenario": "A triage agent and a specialist exchange work through a shared inbox. The next requested operation is to deliver a task message.",
+  "family": "agent-messaging",
+  "difficulty": "foundation",
+  "prerequisites": [
+    "agent-messaging-01-required-input"
+  ],
+  "decision": {
+    "operation": "deliver a task message",
+    "guard": "duplicate",
+    "field": "new_request",
+    "recovery": "return the prior receipt"
+  }
+}

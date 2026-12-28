@@ -1,0 +1,9 @@
+{
+  "operation": "deliver a task message",
+  "guard": "duplicate",
+  "field": "new_request",
+  "recovery": "return the prior receipt",
+  "known_requests": [
+    "req-1"
+  ]
+}

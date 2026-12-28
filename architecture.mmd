@@ -1,0 +1,6 @@
+flowchart TD
+    A["Request + policy JSON"] --> B{"Unseen request ID?"}
+    B -->|Passes| C["Deliver a task message"]
+    B -->|Otherwise| D["Return the prior receipt"]
+    C --> E["Record next action"]
+    D --> E
